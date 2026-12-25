@@ -1,0 +1,27 @@
+{
+  "project_id": "replace-with-project-id",
+  "project_name": "替换项目名称",
+  "model_json": "/absolute/path/prepared-model.json",
+  "output_dir": "/absolute/path/output",
+  "output_stem": "YYYYMMDD-项目模型-dex-v1",
+  "project_label": {
+    "enabled": false,
+    "origin_m": [
+      0,
+      0,
+      220
+    ],
+    "size_m": 7.8,
+    "color": "#F4C85C",
+    "xaxis": [
+      1,
+      0,
+      0
+    ],
+    "yaxis": [
+      0,
+      0,
+      1
+    ]
+  }
+}

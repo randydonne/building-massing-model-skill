@@ -1,0 +1,164 @@
+{
+  "parcels": [
+    {
+      "id": "site",
+      "name": "示例地块",
+      "boundary": [
+        [
+          -10,
+          -10
+        ],
+        [
+          40,
+          -10
+        ],
+        [
+          40,
+          30
+        ],
+        [
+          -10,
+          30
+        ]
+      ]
+    }
+  ],
+  "buildings": [
+    {
+      "id": "demo1",
+      "name": "示例1栋",
+      "parcel": "site",
+      "planning_number": 1,
+      "display_number": "1栋",
+      "planning_floors": 10,
+      "typical_floor_height_m": 3.2,
+      "top_floor_height_m": 3.3,
+      "footprint": [
+        [
+          0,
+          0
+        ],
+        [
+          30,
+          0
+        ],
+        [
+          30,
+          20
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "roof_rotation_deg": 0,
+      "partition_review": {
+        "status": "source_verified",
+        "evidence": "synthetic smoke-test only"
+      },
+      "units": [
+        {
+          "area": "100",
+          "color": "#729BC7",
+          "footprint": [
+            [
+              0,
+              0
+            ],
+            [
+              15,
+              0
+            ],
+            [
+              15,
+              7
+            ],
+            [
+              12,
+              7
+            ],
+            [
+              12,
+              13
+            ],
+            [
+              15,
+              13
+            ],
+            [
+              15,
+              20
+            ],
+            [
+              0,
+              20
+            ]
+          ]
+        },
+        {
+          "area": "120",
+          "color": "#B294C9",
+          "footprint": [
+            [
+              15,
+              0
+            ],
+            [
+              30,
+              0
+            ],
+            [
+              30,
+              20
+            ],
+            [
+              15,
+              20
+            ],
+            [
+              15,
+              13
+            ],
+            [
+              18,
+              13
+            ],
+            [
+              18,
+              7
+            ],
+            [
+              15,
+              7
+            ]
+          ]
+        }
+      ],
+      "common_zones": [
+        {
+          "footprint": [
+            [
+              12,
+              7
+            ],
+            [
+              18,
+              7
+            ],
+            [
+              18,
+              13
+            ],
+            [
+              12,
+              13
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Synthetic execution demo, not a real property"
+  ]
+}
